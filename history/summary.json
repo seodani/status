@@ -22,55 +22,60 @@
     "url": "https://danielstudio.kr",
     "icon": "https://icons.duckduckgo.com/ip3/danielstudio.kr.ico",
     "slug": "다니엘-스튜디오-홈페이지",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 1635,
-    "timeDay": 1661,
-    "timeWeek": 1372,
-    "timeMonth": 1608,
-    "timeYear": 1635,
-    "dailyMinutesDown": {}
+    "time": 1625,
+    "timeDay": 1221,
+    "timeWeek": 1306,
+    "timeMonth": 1581,
+    "timeYear": 1625,
+    "dailyMinutesDown": {
+      "2026-12-23": 1
+    }
   },
   {
     "name": "다니엘 스튜디오 콘텐츠 서버",
     "url": "https://contents.danielstudio.kr",
     "icon": "https://icons.duckduckgo.com/ip3/contents.danielstudio.kr.ico",
     "slug": "다니엘-스튜디오-콘텐츠-서버",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.97%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 670,
-    "timeDay": 626,
-    "timeWeek": 555,
-    "timeMonth": 637,
-    "timeYear": 670,
-    "dailyMinutesDown": {}
+    "time": 671,
+    "timeDay": 694,
+    "timeWeek": 578,
+    "timeMonth": 641,
+    "timeYear": 671,
+    "dailyMinutesDown": {
+      "2026-12-23": 0
+    }
   },
   {
     "name": "다니엘 스튜디오 요리 레시피",
     "url": "https://cookrecipe.danielstudio.kr",
     "icon": "https://icons.duckduckgo.com/ip3/cookrecipe.danielstudio.kr.ico",
     "slug": "다니엘-스튜디오-요리-레시피",
-    "status": "up",
+    "status": "down",
     "uptime": "99.99%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 679,
-    "timeDay": 677,
-    "timeWeek": 543,
-    "timeMonth": 614,
+    "timeDay": 679,
+    "timeWeek": 558,
+    "timeMonth": 616,
     "timeYear": 679,
     "dailyMinutesDown": {
-      "2026-10-03": 14
+      "2026-10-03": 14,
+      "2026-12-23": 0
     }
   },
   {
